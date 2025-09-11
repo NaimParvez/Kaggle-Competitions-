@@ -1,4 +1,4 @@
-# Kaggle-Competitions 🏆
+# Kaggle-Threads🏆
 
 ## 📌 Overview
 This repository contains my work on various **Kaggle competitions**.  
